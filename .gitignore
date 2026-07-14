@@ -1,0 +1,14 @@
+# Secrets (never commit) — keep .env.example
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
